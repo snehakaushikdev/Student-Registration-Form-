@@ -1,0 +1,15 @@
+body {
+  background-color: lightblue;
+}
+h2 {
+  color: darkblue;
+}
+h3 {
+  color: Blue;
+}
+input[type="radio"] {
+  accent-color: purple;
+}
+input[type="submit"] {
+  color: lightblue;
+}
